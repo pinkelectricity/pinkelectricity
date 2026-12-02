@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/header.svg" alt="pinkelectricity" width="100%"></p>
-
 # pinkelectricity
 
 Indie developer and modder. I build tools, mods and apps under **pinklabs**.
@@ -17,7 +15,3 @@ Indie developer and modder. I build tools, mods and apps under **pinklabs**.
 - **Technical art:** getting logos, videos and textures into the game
 - **Tools:** the apps and scripts that make that fast (UI Studio, my build tools)
 - **UX:** designing around how people actually use things
-
----
-
-<p align="center">Created by pinkelectricity · a pinklabs product</p>
